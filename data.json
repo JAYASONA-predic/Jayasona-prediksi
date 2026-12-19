@@ -1,10 +1,632 @@
 {
   "version": "3.2.3",
-  "updated_at": "2026-12-19T20:52:15+00:00",
+  "updated_at": "2026-12-19T23:42:43+00:00",
   "source": "https://www.mbox888.com/_View/Result.aspx",
-  "count": 3074,
+  "count": 3011,
   "archive_count": 3000,
   "matches": [
+    {
+      "id": "82c54a84e1e7c0bf",
+      "league": "PORTUGAL PRIMEIRA LIGA",
+      "kickoff": "Dec 20 2026 4:30AM",
+      "home": "Arouca",
+      "away": "Casa Pia AC",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        1,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e0bc9f8aa75e85a8",
+      "league": "ARGENTINA PRIMERA B NACIONAL (PLAY OFF)",
+      "kickoff": "Dec 20 2026 4:30AM",
+      "home": "Deportivo Madryn",
+      "away": "Colon de Santa Fe",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        3,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9edc31e4eeb375f1",
+      "league": "*SPAIN PRIMERA LALIGA",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "ht": [
+        2,
+        0
+      ],
+      "ft": [
+        3,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ac608d99459aecb2",
+      "league": "*SPAIN PRIMERA LALIGA - OFFSIDE",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Barcelona No.of Offsides",
+      "away": "Real Sociedad No.of Offsides",
+      "ht": null,
+      "ft": [
+        0,
+        5
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3f827173847b4810",
+      "league": "*SPAIN PRIMERA LALIGA - OFFSIDE",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "ht": [
+        7,
+        2
+      ],
+      "ft": [
+        9,
+        4
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "03568b8709de99ea",
+      "league": "*SPAIN PRIMERA LALIGA - TOTAL GOALS MINUTES",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "ht": null,
+      "ft": [
+        57,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5d3e725b8d315e41",
+      "league": "NETHERLANDS EREDIVISIE",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Utrecht",
+      "away": "SC Heerenveen",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "32ea403139377f4e",
+      "league": "SPAIN SEGUNDA DIVISION",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "UD Almeria",
+      "away": "Real Valladolid",
+      "ht": [
+        0,
+        3
+      ],
+      "ft": [
+        1,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ceaedd1e8d741f46",
+      "league": "FRANCE CUP",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Saint Pierre Milizac (n)",
+      "away": "Paris Saint Germain",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        0,
+        6
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cacadbb88b899fc3",
+      "league": "ARGENTINA WOMEN TROFEO DE CAMPEONAS",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "Racing Club (w) (n)",
+      "away": "Boca Juniors (w)",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "92b7e41f2013be22",
+      "league": "SPAIN PRIMERA FEDERACION",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "CD Lugo",
+      "away": "Barakaldo CF",
+      "ht": [
+        2,
+        0
+      ],
+      "ft": [
+        3,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ff82f0333fef8805",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "SC Heerenveen + Arouca",
+      "away": "Utrecht + Casa Pia AC",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        1,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2be4040da4c88a33",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 4:00AM",
+      "home": "SC Heerenveen",
+      "away": "Arouca",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        0,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c80264c3a06ffb78",
+      "league": "*ITALY SERIE A",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        0,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c6c25557f330a665",
+      "league": "*ITALY SERIE A - OFFSIDE",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "AS Roma No.of Offsides",
+      "away": "Juventus No.of Offsides",
+      "ht": null,
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4bf33ee296a13722",
+      "league": "*ITALY SERIE A - OFFSIDE",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "ht": [
+        2,
+        3
+      ],
+      "ft": [
+        8,
+        6
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b5aabc5a9c5ccaca",
+      "league": "*ITALY SERIE A - TOTAL GOALS MINUTES",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "ht": null,
+      "ft": [
+        0,
+        139
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "29dce7bddf27f779",
+      "league": "BELGIUM FIRST DIVISION A",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Lommel SK",
+      "away": "RAAL La Louviere",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        3,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c140ffabf0e60731",
+      "league": "BELGIUM FIRST DIVISION A",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Royal Charleroi SC",
+      "away": "KRC Genk",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        2,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3258e1b4795da729",
+      "league": "ENGLISH NATIONAL LEAGUE",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Tamworth",
+      "away": "Hartlepool United",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        1,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f4ab9cc47102b407",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Royal Charleroi SC",
+      "away": "UD Almeria",
+      "ht": [
+        1,
+        0
+      ],
+      "ft": [
+        2,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f40de7423690e84a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Lommel SK",
+      "away": "Royal Charleroi SC",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        3,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0b1a266ef9e4a8af",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:45AM",
+      "home": "Royal Charleroi SC + UD Almeria",
+      "away": "KRC Genk + Real Valladolid",
+      "ht": [
+        1,
+        4
+      ],
+      "ft": [
+        3,
+        6
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "271948942b06f9f9",
+      "league": "GERMANY BUNDESLIGA 2",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum",
+      "away": "FC Magdeburg",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        2,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "435964a580bb36eb",
+      "league": "GERMANY BUNDESLIGA 2 - HOME TEAM/AWAY TEAM",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum",
+      "away": "FC Magdeburg",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        4,
+        8
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "653a2dc34f8a98e3",
+      "league": "SWITZERLAND SUPER LEAGUE",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "Basel",
+      "away": "Zurich",
+      "ht": [
+        1,
+        0
+      ],
+      "ft": [
+        1,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f81241b944eba08a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "Arouca + Basel",
+      "away": "Casa Pia AC + Zurich",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "376f3a5f6caf1684",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum + Arouca",
+      "away": "FC Magdeburg + Casa Pia AC",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        3,
+        4
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "46390db33d7a8f1d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum + SC Heerenveen",
+      "away": "FC Magdeburg + Utrecht",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        2,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2431525c4523389f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "Arouca",
+      "away": "Basel",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8d2ebbaff1168329",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum",
+      "away": "SC Heerenveen",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        2,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7e58e4840627bbb4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 3:30AM",
+      "home": "VfL Bochum",
+      "away": "Arouca",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        2,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "265ebfe7079caa9c",
+      "league": "NETHERLANDS EERSTE DIVISIE",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "Almere City FC",
+      "away": "Vitesse",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ad0bdd6d853b04a6",
+      "league": "BELGIUM CHALLENGER PRO LEAGUE",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "Club NXT",
+      "away": "Francs Borains",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "1623aadf3b644dea",
+      "league": "CAF CHAMPIONS LEAGUE",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "Maghreb de Fes (N)",
+      "away": "Horoya AC",
+      "ht": [
+        1,
+        0
+      ],
+      "ft": [
+        4,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8be415f0cc0e49fa",
+      "league": "CAF CHAMPIONS LEAGUE",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "Renaissance de Berkane",
+      "away": "Simba SC",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        1,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d5ec5e5257e4dc63",
+      "league": "CAF CONFEDERATION CUP",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "Durban City (N)",
+      "away": "Al Ahly Tripoli",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        0,
+        5
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "41e279d8dd89d289",
+      "league": "CAF CONFEDERATION CUP",
+      "kickoff": "Dec 20 2026 3:00AM",
+      "home": "FAR Rabat",
+      "away": "Azam FC",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        1,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
     {
       "id": "b27a09050ab877e0",
       "league": "ITALY SERIE B",
@@ -52,6 +674,40 @@
       "ft": [
         2,
         2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "15385c19f15d1fcf",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 2:30AM",
+      "home": "UD Almeria",
+      "away": "Modena",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        1,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ba7cda923a498cf6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 2:30AM",
+      "home": "UD Almeria + Modena",
+      "away": "Real Valladolid + Ascoli",
+      "ht": [
+        2,
+        3
+      ],
+      "ft": [
+        3,
+        3
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -171,6 +827,40 @@
       "ft": [
         1,
         1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "28c2f1b8ad200ebc",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 2:00AM",
+      "home": "Almere City FC + AE Kifisia FC",
+      "away": "Vitesse + Atromitos",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        2,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5f67c8924ef51801",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 2:00AM",
+      "home": "Almere City FC",
+      "away": "AE Kifisia FC",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        2
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -733,11 +1423,226 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "e3247b642cc2d184",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Liverpool",
+      "away": "AS Roma",
+      "ht": [
+        1,
+        0
+      ],
+      "ft": [
+        2,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f589aee37efd8ecb",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Lommel SK",
+      "away": "Cordoba CF",
+      "ht": [
+        1,
+        2
+      ],
+      "ft": [
+        3,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5e43878147e79661",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "AS Roma + RB Leipzig",
+      "away": "Juventus + Borussia Dortmund",
+      "ht": [
+        1,
+        2
+      ],
+      "ft": [
+        2,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9886e63d63d6156c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Liverpool + AS Roma",
+      "away": "Tottenham Hotspur + Juventus",
+      "ht": [
+        1,
+        2
+      ],
+      "ft": [
+        2,
+        4
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "74c8faf51bbdcd57",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Royal Charleroi SC",
+      "away": "Cordoba CF",
+      "ht": [
+        1,
+        2
+      ],
+      "ft": [
+        2,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2535ffeba654c7d3",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Almere City FC",
+      "away": "PAOK Thessaloniki",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b7b46d346b32497a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "AS Roma",
+      "away": "RB Leipzig",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f8c0af488791bc6d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "AS Roma",
+      "away": "Villarreal CF",
+      "ht": [
+        0,
+        3
+      ],
+      "ft": [
+        0,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0f411dd6631576c1",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Almere City FC + PAOK Thessaloniki",
+      "away": "Vitesse + Asteras Tripolis",
+      "ht": [
+        1,
+        0
+      ],
+      "ft": [
+        2,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d0830be37416eee2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "AS Roma + Villarreal CF",
+      "away": "Juventus + CA Osasuna",
+      "ht": [
+        3,
+        3
+      ],
+      "ft": [
+        3,
+        4
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ef2272abc4312e4a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:30AM",
+      "home": "Royal Charleroi SC + Cordoba CF",
+      "away": "KRC Genk + Real Sociedad B",
+      "ht": [
+        3,
+        2
+      ],
+      "ft": [
+        4,
+        5
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "5cbf7cfc21a633af",
       "league": "BELGIUM FIRST DIVISION A",
       "kickoff": "Dec 20 2026 1:15AM",
       "home": "Cercle Brugge",
       "away": "Zulte Waregem",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        3,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d450650f8c379fa2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:15AM",
+      "home": "Basel",
+      "away": "Cercle Brugge",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "adb82bf1294c6043",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:15AM",
+      "home": "Cercle Brugge",
+      "away": "Lommel SK",
       "ht": [
         1,
         1
@@ -1147,6 +2052,130 @@
       "ft": [
         2,
         2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e4d4a5571db0dcd6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "St. Gallen",
+      "away": "Basel",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0007cdb45b71ca3a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "Almere City FC",
+      "away": "FCSB",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f378e0d4d633c356",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "SC Heerenveen",
+      "away": "Luzern",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0e11abc92e37a49c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "VfL Bochum",
+      "away": "Luzern",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        2,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "da5e2e98a2b8f532",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "SC Heerenveen + Luzern",
+      "away": "Utrecht + Grasshopper",
+      "ht": [
+        2,
+        1
+      ],
+      "ft": [
+        2,
+        3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "fc44ea88f4ffb001",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "St. Gallen + Basel",
+      "away": "Lausanne-Sport + Zurich",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7ac4cb1136ba7d8e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "Almere City FC + FCSB",
+      "away": "Vitesse + Botosani",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b550cfaa117de0e2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 20 2026 1:00AM",
+      "home": "VfL Bochum + Luzern",
+      "away": "FC Magdeburg + Grasshopper",
+      "ht": [
+        2,
+        1
+      ],
+      "ft": [
+        4,
+        6
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -1793,6 +2822,23 @@
       "ft": [
         5,
         3
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "fa025801284ae37a",
+      "league": "NETHERLANDS EREDIVISIE - HOME TEAM/AWAY TEAM",
+      "kickoff": "Dec 19 2026 11:30PM",
+      "home": "Home Team - Saturday - 3 Matches",
+      "away": "Away Team - Saturday - 3 Matches",
+      "ht": [
+        2,
+        1
+      ],
+      "ft": [
+        2,
+        5
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -6055,6 +7101,23 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "c8fb3b34fcc9488c",
+      "league": "*ITALY SERIE A - HOME TEAM/AWAY TEAM",
+      "kickoff": "Dec 19 2026 10:00PM",
+      "home": "Home Team - Saturday - 3 Matches",
+      "away": "Away Team - Saturday - 3 Matches",
+      "ht": [
+        1,
+        3
+      ],
+      "ft": [
+        5,
+        5
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "c46714a4fcf2a2b0",
       "league": "ITALY SERIE C",
       "kickoff": "Dec 19 2026 9:30PM",
@@ -7200,6 +8263,23 @@
       "ft": [
         1,
         1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a1818ae554e45870",
+      "league": "*SPAIN PRIMERA LALIGA - HOME TEAM/AWAY TEAM",
+      "kickoff": "Dec 19 2026 9:00PM",
+      "home": "Home Team - Saturday - 4 Matches",
+      "away": "Away Team - Saturday - 4 Matches",
+      "ht": [
+        5,
+        5
+      ],
+      "ft": [
+        8,
+        5
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -8820,6 +9900,23 @@
       "ft": [
         2,
         2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ea04e254cf5fcc74",
+      "league": "GERMANY BUNDESLIGA 2 - HOME TEAM/AWAY TEAM",
+      "kickoff": "Dec 19 2026 8:00PM",
+      "home": "Home Team - Saturday - 4 Matches",
+      "away": "Away Team - Saturday - 4 Matches",
+      "ht": [
+        2,
+        5
+      ],
+      "ft": [
+        7,
+        12
       ],
       "status": "Completed",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -49378,1154 +50475,6 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "02a16b673faf6ecf",
-      "league": "HONG KONG PREMIER LEAGUE U22",
-      "kickoff": "Dec 9 2026 6:45PM",
-      "home": "North District FC U22",
-      "away": "Kitchee U22",
-      "ht": [
-        0,
-        3
-      ],
-      "ft": [
-        1,
-        6
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "407e76b95a006c3a",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers",
-      "away": "Cerezo Osaka",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "54a0a514350fa78f",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol",
-      "away": "Fagiano Okayama",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        3,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "4ba7de186a71e31c",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kawasaki Frontale",
-      "away": "Yokohama F Marinos",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": [
-        0,
-        4
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "211a7e0c09aa61bb",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kyoto Sanga",
-      "away": "Sanfrecce Hiroshima",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        1,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d4ef8dd0c6509235",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Vissel Kobe",
-      "away": "Shimizu S-Pulse",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "849af4fc42dc3908",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Yokohama FC",
-      "away": "FC Tokyo",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "87f9efa886a55adb",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers",
-      "away": "Cerezo Osaka",
-      "ht": null,
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "6c3c5ee926541b48",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol",
-      "away": "Fagiano Okayama",
-      "ht": null,
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "5484425c8bf34a30",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kawasaki Frontale",
-      "away": "Yokohama F Marinos",
-      "ht": null,
-      "ft": [
-        0,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e016936927031d57",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kyoto Sanga",
-      "away": "Sanfrecce Hiroshima",
-      "ht": null,
-      "ft": [
-        0,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "119ba9fe24eb8128",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Vissel Kobe",
-      "away": "Shimizu S-Pulse",
-      "ht": null,
-      "ft": [
-        0,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "293692702e3e4b8f",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Yokohama FC",
-      "away": "FC Tokyo",
-      "ht": null,
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "58a796560ad86360",
-      "league": "KOREA K LEAGUE 2 (PLAY OFF)",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Seoul E-Land FC",
-      "away": "Gwangju FC",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "dc6899b83ebb2f25",
-      "league": "UEFA YOUTH LEAGUE",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "SK Super Nova U19 (n)",
-      "away": "Legia Warszawa U19",
-      "ht": [
-        0,
-        4
-      ],
-      "ft": [
-        1,
-        6
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f586a31b5362b26b",
-      "league": "INDIAN FOOTBALL LEAGUE",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "FC Bengaluru United",
-      "away": "Shillong Lajong FC",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "48865e82ba1036fc",
-      "league": "TAIWAN FOOTBALL PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kaohsiung Attackers",
-      "away": "Tainan City FC",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        4,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b7c5668b33707382",
-      "league": "UZBEKISTAN SUPER LEAGUE (PLAY OFF)",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "FK Termez Surkhon (N)",
-      "away": "Bunyodkor Tashkent",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": [
-        0,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "bffd9364f8fe3f5a",
-      "league": "AZERBAIJAN DIVISION 1",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Karvan Yevlax",
-      "away": "Shahdagh Qusar FK",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "576b46dcf212f073",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol + Kawasaki Frontale",
-      "away": "Fagiano Okayama + Yokohama F Marinos",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": [
-        3,
-        4
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e8068292c27c0a7d",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol + Sanfrecce Hiroshima",
-      "away": "Fagiano Okayama + Kyoto Sanga",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        5,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "05e214c96c58b17c",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers + Sanfrecce Hiroshima",
-      "away": "Cerezo Osaka + Kyoto Sanga",
-      "ht": [
-        2,
-        0
-      ],
-      "ft": [
-        4,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "61e15edce26b01c3",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers + Kashiwa Reysol",
-      "away": "Cerezo Osaka + Fagiano Okayama",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        5,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "191978fc107e05a5",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kawasaki Frontale + Sanfrecce Hiroshima",
-      "away": "Yokohama F Marinos + Kyoto Sanga",
-      "ht": [
-        1,
-        2
-      ],
-      "ft": [
-        2,
-        5
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "3a4f65e520d1147f",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Vissel Kobe + FC Tokyo",
-      "away": "Shimizu S-Pulse + Yokohama FC",
-      "ht": [
-        2,
-        2
-      ],
-      "ft": [
-        2,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b443ad3336eb54a6",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers + Kawasaki Frontale",
-      "away": "Cerezo Osaka + Yokohama F Marinos",
-      "ht": [
-        1,
-        2
-      ],
-      "ft": [
-        2,
-        4
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ccfd1cc89985847f",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Vissel Kobe",
-      "away": "FC Tokyo",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "165be5d863a1d729",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kawasaki Frontale",
-      "away": "Sanfrecce Hiroshima",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        0,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "84b3b6d68f3dc112",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers",
-      "away": "Kashiwa Reysol",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        3
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "1349464b87cdaebc",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers",
-      "away": "Kawasaki Frontale",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "eb43f2695b10092a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashima Antlers",
-      "away": "Sanfrecce Hiroshima",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        2,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "78c38b3be03a9222",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol",
-      "away": "Kawasaki Frontale",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        3,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "a864a8c8a8cc7ccc",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 6:00PM",
-      "home": "Kashiwa Reysol",
-      "away": "Sanfrecce Hiroshima",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        3,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "6276a27cdc0d14ba",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Tokyo Verdy",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        3,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "60ea02a5fbcdcbd9",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Tokyo Verdy",
-      "ht": null,
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "aacd68a7665774a4",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Kashima Antlers",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        3,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "a76c7cf706634a44",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Kashiwa Reysol",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        3,
-        3
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0810f42538ff9682",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Kawasaki Frontale",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        3,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "1001b13a25505622",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia",
-      "away": "Sanfrecce Hiroshima",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        3,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "fea32ad446212e40",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia + Kashiwa Reysol",
-      "away": "Tokyo Verdy + Fagiano Okayama",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        6,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c5298e4c2c95b4eb",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia + Kashima Antlers",
-      "away": "Tokyo Verdy + Cerezo Osaka",
-      "ht": [
-        2,
-        1
-      ],
-      "ft": [
-        5,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0539f0e70d50a21a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia + Sanfrecce Hiroshima",
-      "away": "Tokyo Verdy + Kyoto Sanga",
-      "ht": [
-        2,
-        1
-      ],
-      "ft": [
-        5,
-        3
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "4acd454f9d185136",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 5:30PM",
-      "home": "FC Machida Zelvia + Kawasaki Frontale",
-      "away": "Tokyo Verdy + Yokohama F Marinos",
-      "ht": [
-        1,
-        3
-      ],
-      "ft": [
-        3,
-        6
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "af9d29c54c876db5",
-      "league": "JAPAN EMPEROR CUP",
-      "kickoff": "Dec 9 2026 5:00PM",
-      "home": "Gamba Osaka",
-      "away": "Urawa Red Diamonds",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "570de85184ab1ee6",
-      "league": "JAPAN EMPEROR CUP - WHICH TEAM WILL ADVANCE TO NEXT ROUND",
-      "kickoff": "Dec 9 2026 5:00PM",
-      "home": "Gamba Osaka",
-      "away": "Urawa Red Diamonds",
-      "ht": null,
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "99220a06e7d63d12",
-      "league": "UEFA YOUTH LEAGUE",
-      "kickoff": "Dec 9 2026 5:00PM",
-      "home": "Kairat Almaty U19",
-      "away": "Hradec Kralove U19",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "31fe2edeb2361c1a",
-      "league": "MYANMAR NATIONAL LEAGUE",
-      "kickoff": "Dec 9 2026 5:00PM",
-      "home": "Hantharwady United",
-      "away": "Yangon United",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        1,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "4b304ea84b12dfe1",
-      "league": "TURKEY DEVELOPMENT LEAGUE U19",
-      "kickoff": "Dec 9 2026 5:00PM",
-      "home": "Beyoglu Yeni Carsi FK U19",
-      "away": "Bursa Yildirim SK U19",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "dfb5ee2fdce5ebb3",
-      "league": "INDONESIA SUPER LEAGUE",
-      "kickoff": "Dec 9 2026 4:30PM",
-      "home": "Arema FC",
-      "away": "Java United FC",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        0,
-        3
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "8a63ff9ac03b85c0",
-      "league": "INDONESIA SUPER LEAGUE",
-      "kickoff": "Dec 9 2026 4:30PM",
-      "home": "PSIM Yogyakarta",
-      "away": "PSS Sleman",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f90c49480f814410",
-      "league": "INDONESIA LIGA NUSANTARA",
-      "kickoff": "Dec 9 2026 4:30PM",
-      "home": "Persekabpas Pasuruan",
-      "away": "Donggala United",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d33462556af87f6a",
-      "league": "INDONESIA LIGA NUSANTARA",
-      "kickoff": "Dec 9 2026 4:30PM",
-      "home": "Persinab FC",
-      "away": "Pasuruan United",
-      "ht": [
-        3,
-        0
-      ],
-      "ft": [
-        3,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "5aa77bd4db800221",
-      "league": "INDONESIA LIGA NUSANTARA",
-      "kickoff": "Dec 9 2026 4:30PM",
-      "home": "Pesik Kuningan",
-      "away": "Pekanbaru FC",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "8b8041065c4e2789",
-      "league": "TAIWAN FOOTBALL PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 3:00PM",
-      "home": "Hang Yuan FC",
-      "away": "Taipower FC",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        2,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "9f073e5435fe5803",
-      "league": "INDIA DELHI PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 2:30PM",
-      "home": "Garhwal Diamond FC",
-      "away": "Hindustan FC",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "448ffb903d8040fb",
-      "league": "INDIA MUMBAI PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 2:30PM",
-      "home": "Union Bank of India",
-      "away": "Iron Born FC",
-      "ht": [
-        5,
-        0
-      ],
-      "ft": [
-        5,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ef8672f4c2020f83",
-      "league": "INDIA MUMBAI PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 12:30PM",
-      "home": "RCF",
-      "away": "Kalina Rangers CFF",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": [
-        0,
-        4
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f2ba9c267d96c8af",
-      "league": "ENGLISH PREMIER LEAGUE CUP U21",
-      "kickoff": "Dec 9 2026 3:00AM",
-      "home": "Fleetwood Town U21",
-      "away": "Wolverhampton Wanderers U21",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        2,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ac36d2f662828b67",
-      "league": "ITALY SERIE B",
-      "kickoff": "Dec 9 2026 2:30AM",
-      "home": "Sampdoria",
-      "away": "Modena",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e261fb6e2fa37922",
-      "league": "AFC CHAMPIONS LEAGUE ELITE",
-      "kickoff": "Dec 9 2026 2:15AM",
-      "home": "Al Ahli Jeddah",
-      "away": "Shabab Al Ahli Dubai",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        4,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "8b4f6fbf003715fe",
-      "league": "EGYPT PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Al Ittihad Alexandria",
-      "away": "Enppi",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "affda5ba8e490c79",
-      "league": "EGYPT PREMIER LEAGUE",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Ceramica Cleopatra FC",
-      "away": "Arab Contractors",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        0,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ce1e0808aa6cce23",
-      "league": "SPAIN WOMEN PRIMERA DIVISION",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Real Madrid (w)",
-      "away": "Madrid CFF (w)",
-      "ht": [
-        3,
-        0
-      ],
-      "ft": [
-        8,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "7265a888399a2722",
-      "league": "DENMARK WOMEN A-LIGA",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "AGF Aarhus (w)",
-      "away": "Odense Q (w)",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        3,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b01f5114667f3886",
-      "league": "DENMARK WOMEN A-LIGA",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Fortuna Hjorring (w)",
-      "away": "ASA Aarhus (w)",
-      "ht": [
-        3,
-        0
-      ],
-      "ft": [
-        4,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0768c9c72adbbe2d",
-      "league": "DENMARK WOMEN A-LIGA",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Kolding IF (w)",
-      "away": "Midtjylland (w)",
-      "ht": [
-        2,
-        0
-      ],
-      "ft": [
-        2,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "02d245224412d476",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 9 2026 2:00AM",
-      "home": "Al Ittihad Alexandria + Ceramica Cleopatra FC",
-      "away": "Enppi + Arab Contractors",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ea04e254cf5fcc74",
-      "league": "GERMANY BUNDESLIGA 2 - HOME TEAM/AWAY TEAM",
-      "kickoff": "Dec 19 2026 8:00PM",
-      "home": "Home Team - Saturday - 4 Matches",
-      "away": "Away Team - Saturday - 4 Matches",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "a1818ae554e45870",
-      "league": "*SPAIN PRIMERA LALIGA - HOME TEAM/AWAY TEAM",
-      "kickoff": "Dec 19 2026 9:00PM",
-      "home": "Home Team - Saturday - 4 Matches",
-      "away": "Away Team - Saturday - 4 Matches",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c8fb3b34fcc9488c",
-      "league": "*ITALY SERIE A - HOME TEAM/AWAY TEAM",
-      "kickoff": "Dec 19 2026 10:00PM",
-      "home": "Home Team - Saturday - 3 Matches",
-      "away": "Away Team - Saturday - 3 Matches",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
       "id": "2a74a020f9c6d611",
       "league": "FANTASY MATCH",
       "kickoff": "Dec 19 2026 10:00PM",
@@ -50537,761 +50486,15 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "fa025801284ae37a",
-      "league": "NETHERLANDS EREDIVISIE - HOME TEAM/AWAY TEAM",
-      "kickoff": "Dec 19 2026 11:30PM",
-      "home": "Home Team - Saturday - 3 Matches",
-      "away": "Away Team - Saturday - 3 Matches",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "da5e2e98a2b8f532",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "SC Heerenveen + Luzern",
-      "away": "Utrecht + Grasshopper",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "fc44ea88f4ffb001",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "St. Gallen + Basel",
-      "away": "Lausanne-Sport + Zurich",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "7ac4cb1136ba7d8e",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "Almere City FC + FCSB",
-      "away": "Vitesse + Botosani",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b550cfaa117de0e2",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "VfL Bochum + Luzern",
-      "away": "FC Magdeburg + Grasshopper",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e4d4a5571db0dcd6",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "St. Gallen",
-      "away": "Basel",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0007cdb45b71ca3a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "Almere City FC",
-      "away": "FCSB",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f378e0d4d633c356",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "SC Heerenveen",
-      "away": "Luzern",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0e11abc92e37a49c",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:00AM",
-      "home": "VfL Bochum",
-      "away": "Luzern",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "adb82bf1294c6043",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:15AM",
-      "home": "Cercle Brugge",
-      "away": "Lommel SK",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d450650f8c379fa2",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:15AM",
-      "home": "Basel",
-      "away": "Cercle Brugge",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e3247b642cc2d184",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Liverpool",
-      "away": "AS Roma",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "74c8faf51bbdcd57",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Royal Charleroi SC",
-      "away": "Cordoba CF",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "2535ffeba654c7d3",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Almere City FC",
-      "away": "PAOK Thessaloniki",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "9886e63d63d6156c",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Liverpool + AS Roma",
-      "away": "Tottenham Hotspur + Juventus",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f589aee37efd8ecb",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Lommel SK",
-      "away": "Cordoba CF",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b7b46d346b32497a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "AS Roma",
-      "away": "RB Leipzig",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f8c0af488791bc6d",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "AS Roma",
-      "away": "Villarreal CF",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0f411dd6631576c1",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Almere City FC + PAOK Thessaloniki",
-      "away": "Vitesse + Asteras Tripolis",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "5e43878147e79661",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "AS Roma + RB Leipzig",
-      "away": "Juventus + Borussia Dortmund",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d0830be37416eee2",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "AS Roma + Villarreal CF",
-      "away": "Juventus + CA Osasuna",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ef2272abc4312e4a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 1:30AM",
-      "home": "Royal Charleroi SC + Cordoba CF",
-      "away": "KRC Genk + Real Sociedad B",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "28c2f1b8ad200ebc",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 2:00AM",
-      "home": "Almere City FC + AE Kifisia FC",
-      "away": "Vitesse + Atromitos",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "5f67c8924ef51801",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 2:00AM",
-      "home": "Almere City FC",
-      "away": "AE Kifisia FC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "15385c19f15d1fcf",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 2:30AM",
-      "home": "UD Almeria",
-      "away": "Modena",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ba7cda923a498cf6",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 2:30AM",
-      "home": "UD Almeria + Modena",
-      "away": "Real Valladolid + Ascoli",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "265ebfe7079caa9c",
-      "league": "NETHERLANDS EERSTE DIVISIE",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "Almere City FC",
-      "away": "Vitesse",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ad0bdd6d853b04a6",
-      "league": "BELGIUM CHALLENGER PRO LEAGUE",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "Club NXT",
-      "away": "Francs Borains",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "1623aadf3b644dea",
-      "league": "CAF CHAMPIONS LEAGUE",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "Maghreb de Fes (N)",
-      "away": "Horoya AC",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "8be415f0cc0e49fa",
-      "league": "CAF CHAMPIONS LEAGUE",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "Renaissance de Berkane",
-      "away": "Simba SC",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d5ec5e5257e4dc63",
-      "league": "CAF CONFEDERATION CUP",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "Durban City (N)",
-      "away": "Al Ahly Tripoli",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "41e279d8dd89d289",
-      "league": "CAF CONFEDERATION CUP",
-      "kickoff": "Dec 20 2026 3:00AM",
-      "home": "FAR Rabat",
-      "away": "Azam FC",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "271948942b06f9f9",
-      "league": "GERMANY BUNDESLIGA 2",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum",
-      "away": "FC Magdeburg",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "435964a580bb36eb",
-      "league": "GERMANY BUNDESLIGA 2 - HOME TEAM/AWAY TEAM",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum",
-      "away": "FC Magdeburg",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "653a2dc34f8a98e3",
-      "league": "SWITZERLAND SUPER LEAGUE",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "Basel",
-      "away": "Zurich",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f81241b944eba08a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "Arouca + Basel",
-      "away": "Casa Pia AC + Zurich",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "376f3a5f6caf1684",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum + Arouca",
-      "away": "FC Magdeburg + Casa Pia AC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "46390db33d7a8f1d",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum + SC Heerenveen",
-      "away": "FC Magdeburg + Utrecht",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "2431525c4523389f",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "Arouca",
-      "away": "Basel",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "8d2ebbaff1168329",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum",
-      "away": "SC Heerenveen",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "7e58e4840627bbb4",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:30AM",
-      "home": "VfL Bochum",
-      "away": "Arouca",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c80264c3a06ffb78",
-      "league": "*ITALY SERIE A",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c6c25557f330a665",
-      "league": "*ITALY SERIE A - OFFSIDE",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "AS Roma No.of Offsides",
-      "away": "Juventus No.of Offsides",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "4bf33ee296a13722",
-      "league": "*ITALY SERIE A - OFFSIDE",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "ht": [
-        2,
-        3
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b5aabc5a9c5ccaca",
-      "league": "*ITALY SERIE A - TOTAL GOALS MINUTES",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "29dce7bddf27f779",
-      "league": "BELGIUM FIRST DIVISION A",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Lommel SK",
-      "away": "RAAL La Louviere",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c140ffabf0e60731",
-      "league": "BELGIUM FIRST DIVISION A",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Royal Charleroi SC",
-      "away": "KRC Genk",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "3258e1b4795da729",
-      "league": "ENGLISH NATIONAL LEAGUE",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Tamworth",
-      "away": "Hartlepool United",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f4ab9cc47102b407",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Royal Charleroi SC",
-      "away": "UD Almeria",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f40de7423690e84a",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Lommel SK",
-      "away": "Royal Charleroi SC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "0b1a266ef9e4a8af",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 3:45AM",
-      "home": "Royal Charleroi SC + UD Almeria",
-      "away": "KRC Genk + Real Valladolid",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "9edc31e4eeb375f1",
-      "league": "*SPAIN PRIMERA LALIGA",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ac608d99459aecb2",
-      "league": "*SPAIN PRIMERA LALIGA - OFFSIDE",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Barcelona No.of Offsides",
-      "away": "Real Sociedad No.of Offsides",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "3f827173847b4810",
-      "league": "*SPAIN PRIMERA LALIGA - OFFSIDE",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "03568b8709de99ea",
-      "league": "*SPAIN PRIMERA LALIGA - TOTAL GOALS MINUTES",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "5d3e725b8d315e41",
-      "league": "NETHERLANDS EREDIVISIE",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Utrecht",
-      "away": "SC Heerenveen",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "32ea403139377f4e",
-      "league": "SPAIN SEGUNDA DIVISION",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "UD Almeria",
-      "away": "Real Valladolid",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ceaedd1e8d741f46",
-      "league": "FRANCE CUP",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Saint Pierre Milizac (n)",
-      "away": "Paris Saint Germain",
-      "ht": [
-        0,
-        2
-      ],
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "cacadbb88b899fc3",
-      "league": "ARGENTINA WOMEN TROFEO DE CAMPEONAS",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "Racing Club (w) (n)",
-      "away": "Boca Juniors (w)",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "92b7e41f2013be22",
-      "league": "SPAIN PRIMERA FEDERACION",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "CD Lugo",
-      "away": "Barakaldo CF",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "ff82f0333fef8805",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "SC Heerenveen + Arouca",
-      "away": "Utrecht + Casa Pia AC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "2be4040da4c88a33",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 20 2026 4:00AM",
-      "home": "SC Heerenveen",
-      "away": "Arouca",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "82c54a84e1e7c0bf",
-      "league": "PORTUGAL PRIMEIRA LIGA",
-      "kickoff": "Dec 20 2026 4:30AM",
-      "home": "Arouca",
-      "away": "Casa Pia AC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "e0bc9f8aa75e85a8",
-      "league": "ARGENTINA PRIMERA B NACIONAL (PLAY OFF)",
-      "kickoff": "Dec 20 2026 4:30AM",
-      "home": "Deportivo Madryn",
-      "away": "Colon de Santa Fe",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
       "id": "54696c2696878122",
       "league": "ARGENTINA TROFEO DE CAMPEONES",
       "kickoff": "Dec 20 2026 6:30AM",
       "home": "CA River Plate (N)",
       "away": "Belgrano",
-      "ht": null,
+      "ht": [
+        1,
+        0
+      ],
       "ft": null,
       "status": "Running",
       "source": "https://www.mbox888.com/_View/Result.aspx"
@@ -51330,6 +50533,39 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "294ff056135a7822",
+      "league": "BRAZIL WOMEN MARIA BONITA CUP",
+      "kickoff": "Dec 20 2026 7:00AM",
+      "home": "Juventude de Estancia SE (w)",
+      "away": "Ceara CE (w)",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "878a9486ac8f9983",
+      "league": "HONDURAS LIGA NACIONAL (PLAY OFF)",
+      "kickoff": "Dec 20 2026 8:00AM",
+      "home": "CD Olimpia",
+      "away": "CD Marathon",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "607556a49734e8e4",
+      "league": "EL SALVADOR PRIMERA DIVISION (PLAY OFF)",
+      "kickoff": "Dec 20 2026 9:30AM",
+      "home": "CD FAS (N)",
+      "away": "Inter Santa Tecla",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "f432e6613191e55e",
       "league": "AUSTRALIA WOMEN A LEAGUE",
       "kickoff": "Dec 20 2026 10:00AM",
@@ -51346,6 +50582,17 @@
       "kickoff": "Dec 20 2026 10:30AM",
       "home": "Mynavi Sendai (w) (N)",
       "away": "RB Omiya Ardija (w)",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "dbc5a97dc1e51481",
+      "league": "JAPAN J-LEAGUE U21",
+      "kickoff": "Dec 20 2026 11:00AM",
+      "home": "Kawasaki Frontale U21",
+      "away": "Vissel Kobe U21",
       "ht": null,
       "ft": null,
       "status": "Running",
