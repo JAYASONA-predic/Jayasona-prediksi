@@ -1,10 +1,27 @@
 {
   "version": "3.2.3",
-  "updated_at": "2026-12-24T02:42:47+00:00",
+  "updated_at": "2026-12-24T09:26:02+00:00",
   "source": "https://www.mbox888.com/_View/Result.aspx",
-  "count": 3003,
+  "count": 3045,
   "archive_count": 3000,
   "matches": [
+    {
+      "id": "16136b2fb878ce9e",
+      "league": "INDIA MUMBAI PREMIER LEAGUE",
+      "kickoff": "Dec 24 2026 2:30PM",
+      "home": "Union Bank of India",
+      "away": "Mumbai Ultras FC",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        0,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
     {
       "id": "121435944509ef31",
       "league": "JAMAICA PREMIER LEAGUE",
@@ -50299,41 +50316,13 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "ca545a6ecc3948bd",
-      "league": "SAUDI PRO LEAGUE",
-      "kickoff": "Dec 13 2026 12:00AM",
-      "home": "Al Nassr Riyadh",
-      "away": "Al Shabab Riyadh",
+      "id": "fbefd8336541cab8",
+      "league": "INDONESIA SUPER LEAGUE",
+      "kickoff": "Dec 24 2026 4:30PM",
+      "home": "Borneo FC Samarinda",
+      "away": "Arema FC",
       "ht": [
         0,
-        1
-      ],
-      "ft": [
-        2,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "f0a37a5c0dfd2288",
-      "league": "INDIA MUMBAI PREMIER LEAGUE",
-      "kickoff": "Dec 21 2026 5:30PM",
-      "home": "Millat FC",
-      "away": "Waves FC",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "700f6ae1ac0d14e5",
-      "league": "CLUB FRIENDLY",
-      "kickoff": "Dec 24 2026 9:00AM",
-      "home": "Venados FC",
-      "away": "Club America",
-      "ht": [
-        1,
         0
       ],
       "ft": null,
@@ -50341,11 +50330,487 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "3e877dadec610d1a",
-      "league": "COSTA RICA PRIMERA DIVISION (PLAY OFF)",
-      "kickoff": "Dec 24 2026 10:00AM",
-      "home": "Alajuelense",
-      "away": "Cartagines",
+      "id": "aff406283ad16e09",
+      "league": "THAILAND LEAGUE U21",
+      "kickoff": "Dec 24 2026 4:30PM",
+      "home": "Rasi Salai United U21",
+      "away": "Suphanburi FC U21",
+      "ht": [
+        1,
+        3
+      ],
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6e878ddd3eab2d5d",
+      "league": "INDIA DELHI PREMIER LEAGUE",
+      "kickoff": "Dec 24 2026 5:30PM",
+      "home": "Garhwal Heroes FC",
+      "away": "Noida City FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6145f65b37ca6293",
+      "league": "TURKEY CUP QUALIFIERS",
+      "kickoff": "Dec 24 2026 6:00PM",
+      "home": "Gaziantep FK",
+      "away": "Balikesirspor",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a813bc09a6cff687",
+      "league": "THAILAND LEAGUE 1",
+      "kickoff": "Dec 24 2026 7:00PM",
+      "home": "Pattani FC",
+      "away": "Chonburi FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d432b4f82aa9ac33",
+      "league": "THAILAND LEAGUE 1",
+      "kickoff": "Dec 24 2026 8:00PM",
+      "home": "Lamphun Warrior FC",
+      "away": "Ratchaburi FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "65cbb1bbc3d7ded6",
+      "league": "JORDAN PRO LEAGUE",
+      "kickoff": "Dec 24 2026 8:00PM",
+      "home": "Al Jazeera (JOR)",
+      "away": "Al Arabi Irbid",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c3b340f9621931a8",
+      "league": "TURKEY CUP QUALIFIERS",
+      "kickoff": "Dec 24 2026 8:00PM",
+      "home": "Ankara Keciorengucu",
+      "away": "Kocaelispor",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "311424233c8d3f16",
+      "league": "UAE PRO LEAGUE",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Al Nasr SC Dubai",
+      "away": "Khor Fakkan",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e9888a3f9344393a",
+      "league": "UAE PRO LEAGUE U23",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Al Wasl U23",
+      "away": "Ajman U23",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "39e11842b9e6178f",
+      "league": "UAE PRO LEAGUE U23",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Baniyas SC U23",
+      "away": "Al Ittihad Kalba U23",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "bce05d6d7f919ac2",
+      "league": "UAE PRO LEAGUE U23",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "United FC Dubai U23",
+      "away": "Hatta Dubai U23",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cd25c1d0861375cb",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Al Nasr SC Dubai + Al Ain Abu Dhabi",
+      "away": "Khor Fakkan + Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a46bc1067435ccfe",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "ZED FC",
+      "away": "Al Nasr SC Dubai",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "15f1e609e980ce2f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Al Nasr SC Dubai",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "77d9384670136167",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "ZED FC + Al Nasr SC Dubai",
+      "away": "Al Ittihad Alexandria + Khor Fakkan",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9bf19f45d1294b47",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Al Ittihad Alexandria",
+      "away": "Khor Fakkan",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a44ecef9e1a8e94c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 8:50PM",
+      "home": "Khor Fakkan",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7e0aaab0627dc38f",
+      "league": "TUNISIAN LEAGUE",
+      "kickoff": "Dec 24 2026 9:00PM",
+      "home": "Olympique Beja",
+      "away": "CS Sfaxien",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e0e2a4b630b19499",
+      "league": "TURKEY CUP QUALIFIERS",
+      "kickoff": "Dec 24 2026 10:00PM",
+      "home": "Goztepe AS",
+      "away": "Corum FK",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c0298c7a0b6869a3",
+      "league": "EGYPT PREMIER LEAGUE",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "Al Ittihad Alexandria",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b64755eb85f59cf2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "ZED FC",
+      "away": "Al Ahly Cairo",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "07c2c5685ae5d22d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "ZED FC",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "841fc1d9e30aac2a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "Al Ittihad Alexandria",
+      "away": "Ceramica Cleopatra FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "12d4c32052c0458b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "Petrojet",
+      "away": "Al Ittihad Alexandria",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3ebc101e6ddcdaa4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "ZED FC + Al Ahly Cairo",
+      "away": "Al Ittihad Alexandria + Ceramica Cleopatra FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2756c0cf0c1ba9fa",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "ZED FC + Al Ain Abu Dhabi",
+      "away": "Al Ittihad Alexandria + Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "60b39a11fab1eb9b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "Al Ittihad Alexandria",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8652f39f41410aeb",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:00PM",
+      "home": "Modern Sport FC",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "73228c50062e1377",
+      "league": "UAE PRO LEAGUE",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Al Sharjah",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0f9ede5b2490d1a7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Modern Sport FC",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "235f9b249d48688e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Al Ahly Cairo + Al Ain Abu Dhabi",
+      "away": "Ceramica Cleopatra FC + Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "dffe554cc0c63980",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Al Ahly Cairo",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "425cf05c9b887428",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "03902fd6b691a0a0",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 24 2026 11:35PM",
+      "home": "Petrojet",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6f83ddd479a8fe18",
+      "league": "TURKEY CUP QUALIFIERS",
+      "kickoff": "Dec 25 2026 12:00AM",
+      "home": "Trabzonspor",
+      "away": "Sebat SK",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "daad22d5641dab61",
+      "league": "ISRAEL STATE CUP",
+      "kickoff": "Dec 25 2026 1:00AM",
+      "home": "Hapoel Azor (n)",
+      "away": "Maccabi Kiryat Gat FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "1dba65ce25b2d88d",
+      "league": "ISRAEL STATE CUP",
+      "kickoff": "Dec 25 2026 1:00AM",
+      "home": "Maccabi Ironi Kiryat Malakhi",
+      "away": "Ironi Tiberias",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3596e4a27718656b",
+      "league": "ISRAEL STATE CUP",
+      "kickoff": "Dec 25 2026 1:00AM",
+      "home": "Maccabi Yavne",
+      "away": "Maccabi Herzliya",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "87e7255d84f0fda7",
+      "league": "TURKEY CUP QUALIFIERS",
+      "kickoff": "Dec 25 2026 1:30AM",
+      "home": "Besiktas",
+      "away": "Eskisehirspor",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "82edaa4c2b2f0e41",
+      "league": "ALBANIA SUPER LEAGUE",
+      "kickoff": "Dec 25 2026 1:30AM",
+      "home": "Dinamo City",
+      "away": "KF Tirana",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7f4958d29dba821f",
+      "league": "ALBANIA SUPER LEAGUE",
+      "kickoff": "Dec 25 2026 1:30AM",
+      "home": "Teuta Durres",
+      "away": "Egnatia Rrogozhine",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "bb5d4716e6af2f2b",
+      "league": "EGYPT PREMIER LEAGUE",
+      "kickoff": "Dec 25 2026 2:00AM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "Al Ahly Cairo",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2e532382174b40b5",
+      "league": "EGYPT PREMIER LEAGUE",
+      "kickoff": "Dec 25 2026 2:00AM",
+      "home": "Petrojet",
+      "away": "Modern Sport FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5ea9d4e03b8e31c3",
+      "league": "MOROCCO BOTOLA PRO",
+      "kickoff": "Dec 25 2026 2:00AM",
+      "home": "Raja Casablanca",
+      "away": "Wydad Casablanca",
       "ht": null,
       "ft": null,
       "status": "Running",
