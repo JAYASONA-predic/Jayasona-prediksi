@@ -1,10 +1,140 @@
 {
   "version": "3.2.3",
-  "updated_at": "2026-12-29T04:01:02+00:00",
+  "updated_at": "2026-12-29T12:30:35+00:00",
   "source": "https://www.mbox888.com/_View/Result.aspx",
-  "count": 3078,
+  "count": 3259,
   "archive_count": 3000,
   "matches": [
+    {
+      "id": "d573503769004292",
+      "league": "INDIA DELHI PREMIER LEAGUE",
+      "kickoff": "Dec 29 2026 5:30PM",
+      "home": "Tarun Sangha FC",
+      "away": "Garhwal Diamond FC",
+      "ht": [
+        0,
+        0
+      ],
+      "ft": [
+        1,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "00f356a618cb8921",
+      "league": "INDIA MUMBAI PREMIER LEAGUE",
+      "kickoff": "Dec 29 2026 5:30PM",
+      "home": "Mumbai Thunderbolts FC",
+      "away": "CFCI",
+      "ht": [
+        2,
+        1
+      ],
+      "ft": [
+        2,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b6494327dc2d524b",
+      "league": "ALGERIA LEAGUE U20",
+      "kickoff": "Dec 29 2026 5:21PM",
+      "home": "RC Arbaa U20",
+      "away": "ASO Chlef U20",
+      "ht": [
+        1,
+        1
+      ],
+      "ft": [
+        1,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "56c1a3f8d104b977",
+      "league": "AUSTRALIA A-LEAGUE",
+      "kickoff": "Dec 29 2026 4:45PM",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix FC",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": [
+        1,
+        2
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d44a72ab3c644943",
+      "league": "BANGLADESH FEDERATION CUP",
+      "kickoff": "Dec 29 2026 4:30PM",
+      "home": "Bashundhara Kings (N)",
+      "away": "PWD SC",
+      "ht": [
+        4,
+        0
+      ],
+      "ft": [
+        4,
+        0
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2a4fb8b381b123e5",
+      "league": "INDIA MUMBAI PREMIER LEAGUE",
+      "kickoff": "Dec 29 2026 3:30PM",
+      "home": "Mumbai Port Trust FC",
+      "away": "Mumbai Soccer Prodigies",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        0,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "df3081e971947c29",
+      "league": "INDIA DELHI PREMIER LEAGUE",
+      "kickoff": "Dec 29 2026 2:30PM",
+      "home": "Northern United FC",
+      "away": "Friends United FC",
+      "ht": [
+        0,
+        1
+      ],
+      "ft": [
+        1,
+        1
+      ],
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "87048796e09237be",
+      "league": "AUSTRALIA WOMEN A LEAGUE",
+      "kickoff": "Dec 29 2026 1:15PM",
+      "home": "Melbourne Victory (w)",
+      "away": "Wellington Phoenix FC (w)",
+      "ht": null,
+      "ft": null,
+      "status": "Completed",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
     {
       "id": "6f5494d24e5e75fa",
       "league": "PORTUGAL PRIMEIRA LIGA",
@@ -50195,152 +50325,113 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "8d7aeeaaafc41be5",
-      "league": "FANTASY MATCH",
-      "kickoff": "Dec 18 2026 1:00AM",
-      "home": "Salford City",
-      "away": "Ham-Kam",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        1,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "b7f5c81372347171",
-      "league": "Iraq Cup",
-      "kickoff": "Dec 18 2026 12:30AM",
-      "home": "Al Naft SC",
-      "away": "Al Qasim SC",
-      "ht": [
-        1,
-        0
-      ],
-      "ft": [
-        2,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "789d4176aa04dc98",
-      "league": "SAUDI PRO LEAGUE",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Al Hilal Riyadh",
-      "away": "Abha",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        1,
-        0
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "c12298c2fa7ddb04",
-      "league": "QATAR-UAE CHALLENGE SHIELD",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Al Shamal (N)",
-      "away": "Shabab Al Ahli Dubai",
-      "ht": [
-        2,
-        0
-      ],
-      "ft": [
-        4,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "d17de65401ec3d13",
-      "league": "KENYA PREMIER LEAGUE",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Gor Mahia FC",
-      "away": "Ulinzi Stars",
-      "ht": null,
-      "ft": null,
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "bc3e7af652b67781",
-      "league": "ISRAEL WOMEN PREMIER LEAGUE",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Bnot Netanya (w)",
-      "away": "FC Kiryat Gat (w)",
-      "ht": [
-        0,
-        1
-      ],
-      "ft": [
-        0,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "07d4348b17807c95",
-      "league": "ISRAEL WOMEN PREMIER LEAGUE",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Hapoel Jerusalem (w)",
-      "away": "Hapoel Raanana (w)",
-      "ht": [
-        1,
-        1
-      ],
-      "ft": [
-        3,
-        2
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "3ffdc47690b7a7df",
-      "league": "ISRAEL WOMEN PREMIER LEAGUE",
-      "kickoff": "Dec 18 2026 12:00AM",
-      "home": "Hapoel Tel Aviv (w)",
-      "away": "Maccabi Holon FC (w)",
-      "ht": [
-        0,
-        0
-      ],
-      "ft": [
-        0,
-        1
-      ],
-      "status": "Completed",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "87048796e09237be",
-      "league": "AUSTRALIA WOMEN A LEAGUE",
-      "kickoff": "Dec 29 2026 1:15PM",
-      "home": "Melbourne Victory (w)",
-      "away": "Wellington Phoenix FC (w)",
+      "id": "bc9dff55afe6a8b5",
+      "league": "INDIA MUMBAI PREMIER LEAGUE",
+      "kickoff": "Dec 28 2026 12:30PM",
+      "home": "Bank of India",
+      "away": "Iron Born FC",
       "ht": null,
       "ft": null,
       "status": "Running",
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "56c1a3f8d104b977",
-      "league": "AUSTRALIA A-LEAGUE",
-      "kickoff": "Dec 29 2026 4:45PM",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix FC",
+      "id": "964f33f4a55af4d5",
+      "league": "TURKEY DEVELOPMENT LEAGUE U19",
+      "kickoff": "Dec 29 2026 7:00PM",
+      "home": "Umraniyespor U19",
+      "away": "Eskisehirspor U19",
+      "ht": [
+        0,
+        2
+      ],
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a2f181cf6dba4a54",
+      "league": "SAUDI 2ND DIVISION",
+      "kickoff": "Dec 29 2026 8:15PM",
+      "home": "Al Kawkab",
+      "away": "Jerash FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7f782281baa141a1",
+      "league": "SAUDI 1ST DIVISION",
+      "kickoff": "Dec 29 2026 8:25PM",
+      "home": "Al Bukayriyah",
+      "away": "Al Najma Unaizah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d9b250524fa2540d",
+      "league": "SAUDI 2ND DIVISION",
+      "kickoff": "Dec 29 2026 8:30PM",
+      "home": "Hetten FC Samtah",
+      "away": "Mudhar",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "edfbe555e3e1c6ed",
+      "league": "IRAN PRO LEAGUE",
+      "kickoff": "Dec 29 2026 8:45PM",
+      "home": "Mes Shahre Babak",
+      "away": "Tractor Sazi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e0e9513c89aba45e",
+      "league": "UAE LEAGUE U19",
+      "kickoff": "Dec 29 2026 8:45PM",
+      "home": "Al Fath FC Dubai U19",
+      "away": "Al Sharjah U19",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "76bda60378b7928e",
+      "league": "UAE LEAGUE U19",
+      "kickoff": "Dec 29 2026 8:45PM",
+      "home": "Al Wasl U19",
+      "away": "Al Jazira Abu Dhabi U19",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3898de8996e0719f",
+      "league": "UAE LEAGUE U19",
+      "kickoff": "Dec 29 2026 8:45PM",
+      "home": "Baniyas SC U19",
+      "away": "Ajman U19",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "89af785a3058a8a7",
+      "league": "SAUDI 1ST DIVISION",
+      "kickoff": "Dec 29 2026 8:45PM",
+      "home": "Al Okhdood",
+      "away": "Al Orubah",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -50369,11 +50460,132 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "41c2e28605669fce",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a61c072143cb28af",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "United FC Dubai",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ea57aaa420ebe716",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Wadi Degla SC",
+      "away": "Al Sharjah",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b1db35672744bbbc",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Al Sharjah",
+      "away": "Al Ain Abu Dhabi",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5da1d083e58040e7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Al Sharjah",
+      "away": "United FC Dubai",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0ba2872d9113253f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Al Sharjah + Al Ain Abu Dhabi",
+      "away": "Al Nasr SC Dubai + Ajman",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "53e48da65cfa9fbe",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Al Sharjah + United FC Dubai",
+      "away": "Al Nasr SC Dubai + Khor Fakkan",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3263adb841c16784",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "United FC Dubai + Al Ain Abu Dhabi",
+      "away": "Khor Fakkan + Ajman",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "87e58f374e78da8a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Wadi Degla SC + Al Sharjah",
+      "away": "Asyut Petroleum + Al Nasr SC Dubai",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cf8b40c971391935",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 8:55PM",
+      "home": "Ceramica Cleopatra FC + Al Sharjah",
+      "away": "Talaea El Gaish SC + Al Nasr SC Dubai",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "b6f42d4d6fdf6d82",
       "league": "JORDAN PRO LEAGUE",
       "kickoff": "Dec 29 2026 9:00PM",
       "home": "Al Arabi Irbid",
       "away": "Al Hussein (JOR)",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4741694965f42802",
+      "league": "OMAN PROFESSIONAL LEAGUE",
+      "kickoff": "Dec 29 2026 9:15PM",
+      "home": "Al Nasr (OMA)",
+      "away": "Samail",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -50402,6 +50614,138 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "73d65e494cee7ac5",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Wadi Degla SC + Al Masry SC",
+      "away": "Asyut Petroleum + Modern Sport FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c6b052d2b4fc8542",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC + Al Masry SC",
+      "away": "Talaea El Gaish SC + Modern Sport FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "085a9e6bdef33347",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC + Wadi Degla SC",
+      "away": "Talaea El Gaish SC + Asyut Petroleum",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c5a22fd2b0168959",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC + ZED FC",
+      "away": "Talaea El Gaish SC + Smouha SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6c8df437a679e71e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Wadi Degla SC + ZED FC",
+      "away": "Asyut Petroleum + Smouha SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7f90de560ab056ec",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Wadi Degla SC",
+      "away": "Al Masry SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "30b58b6e6fc9cd9c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Wadi Degla SC",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "af2286083081a0a7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "Al Masry SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "07cca68868ac7e0d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f0191d33b8e3675e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 29 2026 11:00PM",
+      "home": "Ceramica Cleopatra FC",
+      "away": "Wadi Degla SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e12343490d6ae170",
+      "league": "OMAN PROFESSIONAL LEAGUE",
+      "kickoff": "Dec 29 2026 11:25PM",
+      "home": "Bahla Club",
+      "away": "Al Musannah FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6f6c8a3f412df210",
+      "league": "SAUDI 1ST DIVISION",
+      "kickoff": "Dec 29 2026 11:25PM",
+      "home": "Al Wehda Club Mecca",
+      "away": "Jeddah Club",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "8b23d2b174e78e5f",
       "league": "UAE PRO LEAGUE",
       "kickoff": "Dec 29 2026 11:45PM",
@@ -50424,11 +50768,44 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "04c7f42709341183",
-      "league": "BAHRAIN PREMIER LEAGUE",
-      "kickoff": "Dec 30 2026 1:00AM",
-      "home": "Al Ettihad",
-      "away": "Al Hala",
+      "id": "e716ca6c8f9908da",
+      "league": "ALGERIA 1ST DIVISION",
+      "kickoff": "Dec 30 2026 12:45AM",
+      "home": "CR Temouchent",
+      "away": "USM Alger",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4bb313ec0b53a1f2",
+      "league": "ISRAEL PREMIER LEAGUE",
+      "kickoff": "Dec 30 2026 1:30AM",
+      "home": "Hapoel Ironi Kiryat Shmona",
+      "away": "Hapoel Jerusalem",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "54046a44bf5c7e91",
+      "league": "ISRAEL PREMIER LEAGUE",
+      "kickoff": "Dec 30 2026 1:30AM",
+      "home": "Ironi Tiberias",
+      "away": "Maccabi Petah Tikva",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e552ee0668145721",
+      "league": "ISRAEL PREMIER LEAGUE",
+      "kickoff": "Dec 30 2026 1:45AM",
+      "home": "Hapoel Petah Tikva",
+      "away": "Maccabi Haifa",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -50479,11 +50856,319 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "229df7bca155b962",
+      "league": "ISRAEL PREMIER LEAGUE",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Beitar Jerusalem",
+      "away": "Bnei Sakhnin",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c4946a241e4c98a9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel",
+      "away": "Barnet",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0306bea92f7256fa",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel",
+      "away": "Accrington Stanley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "810450991fe44a62",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel",
+      "away": "Colchester United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e9d7597f8862bb0a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "York City",
+      "away": "Al Masry SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cc001866dbed1a06",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "York City",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "04076dff24c43ff9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Leeds United",
+      "away": "Wrexham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9d0aa418a57e0681",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Manchester City",
+      "away": "Wrexham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "30ae4eb99f00c3a4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Reading",
+      "away": "Penafiel",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "206cabc791269182",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Wrexham",
+      "away": "Stoke City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a9dfa49f642f3f1d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Wrexham",
+      "away": "Burnley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7616705b8a71e8e7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "York City + ZED FC",
+      "away": "Fleetwood Town + Smouha SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6deb78330a90e7aa",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "York City + Al Masry SC",
+      "away": "Fleetwood Town + Modern Sport FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "63792257d67f3307",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Reading + Penafiel",
+      "away": "Peterborough United + Amarante FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3a41f458bd446473",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Al Masry SC",
+      "away": "ZED FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "039ffa2869123467",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Manchester City + Wrexham",
+      "away": "Everton + Blackburn Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7518630f9814d228",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel + Accrington Stanley",
+      "away": "Amarante FC + Rotherham United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "81288515a403d5cb",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel + Barnet",
+      "away": "Amarante FC + Gillingham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "14f0942b43a8ba72",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Penafiel + Colchester United",
+      "away": "Amarante FC + Crawley Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f4727d92b8dae14a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Al Masry SC + ZED FC",
+      "away": "Modern Sport FC + Smouha SC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9752e8471e055dc1",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Leeds United + Wrexham",
+      "away": "Hull City + Blackburn Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e66011b4165c68a2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Wrexham + Stoke City",
+      "away": "Blackburn Rovers + Bristol City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "04c82ff5a9fe72df",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:00AM",
+      "home": "Wrexham + Burnley",
+      "away": "Blackburn Rovers + Lincoln City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "53746cf6146ee4e8",
       "league": "PORTUGAL PRIMEIRA LIGA",
       "kickoff": "Dec 30 2026 2:45AM",
       "home": "Casa Pia AC",
       "away": "Famalicao",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9c8fe04426589ef3",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:45AM",
+      "home": "Wolverhampton Wanderers",
+      "away": "Famalicao",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9c757ccd90b54366",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:45AM",
+      "home": "Famalicao + Benfica",
+      "away": "Casa Pia AC + Sporting Lisbon",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "92badb7b7989fb64",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:45AM",
+      "home": "West Bromwich Albion",
+      "away": "Famalicao",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8eb67f0ea0e7aff6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:45AM",
+      "home": "Birmingham City",
+      "away": "Famalicao",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d9923e67b72af5ea",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 2:45AM",
+      "home": "Famalicao",
+      "away": "Benfica",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -50501,22 +51186,11 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
-      "id": "db3fc8cbfa326240",
-      "league": "ICELAND PREMIER LEAGUE",
-      "kickoff": "Dec 30 2026 3:15AM",
-      "home": "IR Reykjavik",
-      "away": "Armann",
-      "ht": null,
-      "ft": null,
-      "status": "Running",
-      "source": "https://www.mbox888.com/_View/Result.aspx"
-    },
-    {
-      "id": "94744621288faf38",
-      "league": "ICELAND PREMIER LEAGUE",
-      "kickoff": "Dec 30 2026 3:15AM",
-      "home": "Tindastoll",
-      "away": "Grindavik",
+      "id": "fbd983c763dde931",
+      "league": "ALGERIA 1ST DIVISION",
+      "kickoff": "Dec 30 2026 3:00AM",
+      "home": "MC Alger",
+      "away": "JS Saoura",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -50638,6 +51312,94 @@
       "kickoff": "Dec 30 2026 3:30AM",
       "home": "Tottenham Hotspur No.of Offsides",
       "away": "Brighton & Hove Albion No.of Offsides",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4b19fab75a15b72b",
+      "league": "*ENGLISH PREMIER LEAGUE - TOTAL GOALS MINUTES",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7ea11df58b90192f",
+      "league": "*ENGLISH PREMIER LEAGUE - TOTAL GOALS MINUTES",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9a200bee66ad4b1b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United + Stoke City",
+      "away": "Hull City + Bristol City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9d3b9f96b91e72e7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United",
+      "away": "Stoke City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0c439eca7b0ad1cc",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United",
+      "away": "Burnley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "1ca8a9bebd36b2f4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United",
+      "away": "Manchester City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3fd27e2bdb678c6c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United + Burnley",
+      "away": "Hull City + Lincoln City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "365727d9aa2b945a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:30AM",
+      "home": "Leeds United + Manchester City",
+      "away": "Hull City + Everton",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -51084,6 +51846,1205 @@
       "source": "https://www.mbox888.com/_View/Result.aspx"
     },
     {
+      "id": "908121ff78316bae",
+      "league": "ENGLISH NORTHERN PREMIER DIVISION",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leek Town FC",
+      "away": "Alfreton Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "14d609c5f344d2fd",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle + Stockport County",
+      "away": "Milton Keynes Dons + Huddersfield Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "45760646f8c3d5e9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County + Port Vale",
+      "away": "Shrewsbury Town + Bristol Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "81a5dd52a8b4f660",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Stockport County + Wycombe Wanderers",
+      "away": "Huddersfield Town + Stevenage FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "51d66216c2a5f242",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley + Bradford City",
+      "away": "Burton Albion + Blackpool",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cc626ab0a9eac41b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town + Salford City",
+      "away": "Oldham Athletic + Rochdale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "fd4fbbd1d3a5bbc9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Manchester City + Burnley",
+      "away": "Everton + Lincoln City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "203985e02b0786db",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle + Wycombe Wanderers",
+      "away": "Milton Keynes Dons + Stevenage FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "55788689e9a57fef",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Colchester United + Barnet",
+      "away": "Crawley Town + Gillingham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "101b234725e3f2b3",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers + Benfica",
+      "away": "Watford + Sporting Lisbon",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ad56459ebd503973",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley + Oxford United",
+      "away": "Burton Albion + Bromley FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c17657692fab31ce",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading + Colchester United",
+      "away": "Peterborough United + Crawley Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8dd11d052530362e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Accrington Stanley + Colchester United",
+      "away": "Rotherham United + Crawley Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "70a677c8552967da",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City + Plymouth Argyle",
+      "away": "Leyton Orient + Milton Keynes Dons",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f6203dbcf84c167e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "West Bromwich Albion + Benfica",
+      "away": "Preston North End + Sporting Lisbon",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "1a6d9c2bac1cac43",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley + Cambridge United",
+      "away": "Burton Albion + Doncaster Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4c5ff1ac05d4a8a6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United + Norwich City",
+      "away": "Derby County + Charlton Athletic",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f3ddc0290f40b3e4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield Wednesday + Wycombe Wanderers",
+      "away": "Mansfield Town + Stevenage FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "97c22ec04855bb7d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Bradford City + Cambridge United",
+      "away": "Blackpool + Doncaster Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "53f654bd5451ab25",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle + Sheffield Wednesday",
+      "away": "Milton Keynes Dons + Mansfield Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7095470d78c1daf8",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield Wednesday + Stockport County",
+      "away": "Mansfield Town + Huddersfield Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4977374e14abf334",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Port Vale + Salford City",
+      "away": "Bristol Rovers + Rochdale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "325d6c6b0e2e5a97",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County + Salford City",
+      "away": "Shrewsbury Town + Rochdale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d035c1279bab873d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town + Northampton Town",
+      "away": "Oldham Athletic + Cheltenham Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3fe3528f659ac4d3",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City + Wycombe Wanderers",
+      "away": "Leyton Orient + Stevenage FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "abd564202b583c8c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading + Accrington Stanley",
+      "away": "Peterborough United + Rotherham United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8a54baebde5c83bc",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town + Newport County",
+      "away": "Oldham Athletic + Shrewsbury Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0539927ca5cf0906",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town + Bradford City",
+      "away": "AFC Wimbledon + Blackpool",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "1972d4ec40ad7cad",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City + Stockport County",
+      "away": "Leyton Orient + Huddersfield Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "dcaeb2895f9e6aaa",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading + Barnet",
+      "away": "Peterborough United + Gillingham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c46e4f75b66ce8ca",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Accrington Stanley + Barnet",
+      "away": "Rotherham United + Gillingham",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c9d77e719923c767",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers + West Bromwich Albion",
+      "away": "Watford + Preston North End",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2b9c030142754a36",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Bradford City + Oxford United",
+      "away": "Blackpool + Bromley FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7bb614f6d51cd5d7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town + Cambridge United",
+      "away": "AFC Wimbledon + Doncaster Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f37965b956095941",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town + Port Vale",
+      "away": "Oldham Athletic + Bristol Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6a0790b944ec0805",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County + Northampton Town",
+      "away": "Shrewsbury Town + Cheltenham Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2cf45c8f6895ba89",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Northampton Town + Salford City",
+      "away": "Cheltenham Town + Rochdale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "36964ac716f09356",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle",
+      "away": "Wycombe Wanderers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9a2db519c92dcdf6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle",
+      "away": "Sheffield Wednesday",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6073efa4050561a3",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Plymouth Argyle",
+      "away": "Stockport County",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6c593bcd090e83ab",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Millwall",
+      "away": "Norwich City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4251bec5f65b83a5",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Millwall",
+      "away": "Swansea City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9e4aeda6c7f284cd",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Manchester City",
+      "away": "Stoke City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b7d8b8e44f4c9762",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Manchester City",
+      "away": "Burnley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "9bdd638b27286404",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County",
+      "away": "Port Vale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "49d124cf652b0670",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County",
+      "away": "Northampton Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5d5811cfe9f044db",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Newport County",
+      "away": "Salford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "03ba3d4df4ce8f84",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Bradford City",
+      "away": "Cambridge United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f9e9c58ba99b0a8b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Bradford City",
+      "away": "Oxford United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "904dc53bde2d695c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Stockport County",
+      "away": "Wycombe Wanderers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7559433950caa40c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Colchester United",
+      "away": "Barnet",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "377813a5347de09e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City",
+      "away": "Wycombe Wanderers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5bb413b78586b405",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City",
+      "away": "Sheffield Wednesday",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d386ff0aa7b883ed",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City",
+      "away": "Plymouth Argyle",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "775c431dfb391657",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City",
+      "away": "Stockport County",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ce224dc61b0ba6f6",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield Wednesday",
+      "away": "Wycombe Wanderers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a4c71a4abb18097c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield Wednesday",
+      "away": "Stockport County",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7747970abd9a77fa",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers",
+      "away": "Benfica",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "69390fc0cdc0d46f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers",
+      "away": "Birmingham City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "363d0bbf2326b6b9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers",
+      "away": "West Bromwich Albion",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d8e4e2dd16738ae4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Accrington Stanley",
+      "away": "Barnet",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7f16823f9bbd090d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Accrington Stanley",
+      "away": "Colchester United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "53a9022ac80195ee",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough",
+      "away": "Norwich City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0adad6bb5403a25a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough",
+      "away": "Millwall",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a7258e7a3b3e842d",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough",
+      "away": "Swansea City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3e9cc95815f9bd33",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading",
+      "away": "Barnet",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0f55a1944b3fc9ca",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Oxford United",
+      "away": "Cambridge United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "dab471c8cf0ac19c",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Norwich City + Swansea City",
+      "away": "Charlton Athletic + Queens Park Rangers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f0eb10ca3340761a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town + Barnsley",
+      "away": "AFC Wimbledon + Burton Albion",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "364c3f453f5c71c2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Wolverhampton Wanderers + Birmingham City",
+      "away": "Watford + Cardiff City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "3c7e496b19249361",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Oxford United + Cambridge United",
+      "away": "Bromley FC + Doncaster Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e51bbfaf571cac0a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Stoke City + Burnley",
+      "away": "Bristol City + Lincoln City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5c9c9d99969b0649",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough + Swansea City",
+      "away": "Bolton Wanderers + Queens Park Rangers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a0db6e83e6dea5c7",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough + Millwall",
+      "away": "Bolton Wanderers + Portsmouth",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0448fcbbe973f5ce",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town + Oxford United",
+      "away": "AFC Wimbledon + Bromley FC",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b31fe07f31b0c589",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Northampton Town + Port Vale",
+      "away": "Cheltenham Town + Bristol Rovers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2033a5dff61b893f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United + Millwall",
+      "away": "Derby County + Portsmouth",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d3c7d1e32596624b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Manchester City + Stoke City",
+      "away": "Everton + Bristol City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "b09051d856e27369",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Leicester City + Sheffield Wednesday",
+      "away": "Leyton Orient + Mansfield Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "276c1c15d92b57ad",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United + Middlesbrough",
+      "away": "Derby County + Bolton Wanderers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "d40aa7701715c2b9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "West Bromwich Albion + Birmingham City",
+      "away": "Preston North End + Cardiff City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a721010485ce06f2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Millwall + Swansea City",
+      "away": "Portsmouth + Queens Park Rangers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "266561fe7432a7ce",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Millwall + Norwich City",
+      "away": "Portsmouth + Charlton Athletic",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "555841ef8fcbfd8e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Middlesbrough + Norwich City",
+      "away": "Bolton Wanderers + Charlton Athletic",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f1ee0997238465ed",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United + Swansea City",
+      "away": "Derby County + Queens Park Rangers",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "8947e9db1bd13f2b",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6ad8ad0df4fb5954",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United",
+      "away": "Norwich City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c353e27419944520",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United",
+      "away": "Millwall",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "7327fdeeb46fbb66",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Sheffield United",
+      "away": "Swansea City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f78f39894a57c291",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "West Bromwich Albion",
+      "away": "Benfica",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e3c4ea95f5850039",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "West Bromwich Albion",
+      "away": "Birmingham City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5c372235d4a10f02",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Port Vale",
+      "away": "Salford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "25875e160728e6ca",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Northampton Town",
+      "away": "Port Vale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "2a03587f5942059a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Northampton Town",
+      "away": "Salford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "6a45bd900d5f4e15",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town",
+      "away": "Port Vale",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "50256a42f78d56a9",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town",
+      "away": "Northampton Town",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c8fa95c077a7ccd4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town",
+      "away": "Newport County",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "e2779e53698c0d7a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Grimsby Town",
+      "away": "Salford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "fd2c971386ae5839",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading",
+      "away": "Accrington Stanley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "ec6ecba6275af670",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Reading",
+      "away": "Colchester United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "a4e21f322b3f09d4",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Stoke City",
+      "away": "Burnley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "fd53e494f8d71427",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Norwich City",
+      "away": "Swansea City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "223ecb6ad755fbca",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley",
+      "away": "Cambridge United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "de88af7506607ec0",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley",
+      "away": "Bradford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "cbcca2d0ca6d094f",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Barnsley",
+      "away": "Oxford United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "4fc8c282ad34e210",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town",
+      "away": "Barnsley",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "0168796a8de7d8df",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town",
+      "away": "Cambridge United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "c6312e2773258252",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town",
+      "away": "Bradford City",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "f03bad6ddc05fd7a",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 3:45AM",
+      "home": "Luton Town",
+      "away": "Oxford United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
       "id": "8aff273f2de0bb74",
       "league": "ENGLISH LEAGUE CHAMPIONSHIP",
       "kickoff": "Dec 30 2026 4:00AM",
@@ -51100,6 +53061,28 @@
       "kickoff": "Dec 30 2026 4:00AM",
       "home": "Reading",
       "away": "Peterborough United",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "dfee758385912eb2",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 4:00AM",
+      "home": "Birmingham City",
+      "away": "Benfica",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "529ccae844c8a80e",
+      "league": "FANTASY MATCH",
+      "kickoff": "Dec 30 2026 4:00AM",
+      "home": "Birmingham City + Benfica",
+      "away": "Cardiff City + Sporting Lisbon",
       "ht": null,
       "ft": null,
       "status": "Running",
@@ -51155,6 +53138,17 @@
       "kickoff": "Dec 30 2026 4:15AM",
       "home": "Everton No.of Offsides",
       "away": "Manchester City No.of Offsides",
+      "ht": null,
+      "ft": null,
+      "status": "Running",
+      "source": "https://www.mbox888.com/_View/Result.aspx"
+    },
+    {
+      "id": "5400690d70d48202",
+      "league": "*ENGLISH PREMIER LEAGUE - TOTAL GOALS MINUTES",
+      "kickoff": "Dec 30 2026 4:15AM",
+      "home": "Everton",
+      "away": "Manchester City",
       "ht": null,
       "ft": null,
       "status": "Running",
